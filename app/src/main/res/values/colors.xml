@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#1E2A38</color>
+    <color name="accent">#FF7A00</color>
+    <color name="page_bg">#F4F5F7</color>
+    <color name="text_main">#1E2A38</color>
+    <color name="text_sub">#6B7280</color>
+    <color name="line">#E2E5EA</color>
+    <color name="ic_bg">#1E2A38</color>
+</resources>

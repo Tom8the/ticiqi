@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 白色提词板 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,31h38a4,4 0 0 1 4,4v38a4,4 0 0 1 -4,4h-38a4,4 0 0 1 -4,-4v-38a4,4 0 0 1 4,-4z" />
+    <!-- 台词行 -->
+    <path
+        android:fillColor="#1E2A38"
+        android:pathData="M38,39h32v4h-32z M38,48h26v4h-26z M38,57h21v4h-21z M38,66h17v4h-17z" />
+    <!-- 向上滚动箭头 -->
+    <path
+        android:fillColor="#FF7A00"
+        android:pathData="M67,54l8,9h-5v9h-6v-9h-5z" />
+</vector>
